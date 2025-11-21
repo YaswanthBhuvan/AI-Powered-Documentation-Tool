@@ -1,0 +1,8 @@
+# Core dependencies
+openai==1.3.5        # For GPT model integration
+langchain==0.0.350   # Optional: orchestration of LLM workflows
+
+# Utilities
+python-dotenv==1.0.0 # For environment variable management
+requests==2.31.0     # For API calls
+pytest==7.4.3        # For testing
